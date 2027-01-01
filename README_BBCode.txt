@@ -1,6 +1,6 @@
 [size=6][b]HRCabbyCodes[/b][/size]
 
-A [b]cheat panel[/b] for [b]Clive Barker's Hellraiser: Revival[/b] on Steam. Pause the game and a panel appears beside the pause menu.
+A [b]cheat panel[/b] for [b]Clive Barker's Hellraiser: Revival[/b]. Pause the game and a panel appears beside the pause menu.
 
 This mod is open source! Check it out at [url=https://github.com/SirCabby/HRCabbyCodes]https://github.com/SirCabby/HRCabbyCodes[/url]
 
